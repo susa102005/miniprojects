@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Three Animation Boxes</title>
+    <style>
+        h1{
+            background-color: chocolate;
+            color: azure;
+            text-align: center;
+            text-shadow:0px 0px 7px rgba(0, 0, 0, 1);
+            padding: 20px;
+            margin: 20px auto;
+            margin-top: 20%;
+            width:auto;
+            border-radius: 20px;
+            border: 2px solid black;
+
+        }
+        .card{
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 0px auto;
+        }
+        .card p{
+            display: flex;
+            background-color: chocolate;
+            align-items: center;
+            aspect-ratio: 1/1;
+            justify-content: center;
+            width:200px;
+            min-width:120px;
+            border: 2px solid black;
+            border-radius: 15px;
+            font-size: 20px;
+            font-weight: bold;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            transition: 0.3s ease;
+        }
+
+        #zoom:hover{
+            background-color: rgb(236, 80, 18);
+            box-shadow: 0px 0px 20px rgba(0, 0, 0, 1);
+            transform:scale(1.05);
+
+        }
+        #rotate:hover{
+            background-color: rgb(236, 80, 18);
+            box-shadow: 0px 0px 20px rgba(0, 0, 0, 1);
+            transform: rotate(10deg);
+            transition: 0.1s ease;
+        }
+        #slideup:hover{
+            background-color: rgb(236, 80, 18);
+            box-shadow: 0px 0px 20px rgba(0, 0, 0, 1);
+            transform: translateY(-10px);
+        }
+        h1:hover{
+            background: linear-gradient(rgb(255, 167, 4) , rgba(255, 60, 0, 0.849));
+            transform: scale(0.95);
+        }
+        @media screen and (max-width:600px) {
+            h1{
+                color: rgb(3, 0, 5);
+            }
+            
+        } 
+    </style>
+</head>
+<body>
+    <h1>My Animation Boxes</h1>
+    <div class="card">
+        <p id="zoom">Zoom</p>
+        <p id="rotate">Rotate</p>
+        <p id="slideup">SlideUp</p>
+    </div>
+    
+</body>
+</html>

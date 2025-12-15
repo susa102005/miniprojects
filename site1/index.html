@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Web Dev Profile</title>
+    <style>
+        body{
+            background-color: black;
+            font-family: Arial, Helvetica, sans-serif;
+            color: white;
+            text-shadow:0px 0px 10px rgba(0, 0, 0, 1);
+        }
+        .card img{
+            display: block;
+            padding: 20px;
+            margin: 20px auto;
+            width: 200px;
+            max-width: 800px;
+        }
+        h1{
+            background-color: grey;
+            text-align: center;
+            padding: 20px;
+            margin: 20px auto;
+            width: auto;
+            border: 2px solid rgb(255, 255, 255);
+            border-radius: 10px;
+            position:sticky;
+            top: 0px;
+            z-index: 3;
+        }
+        .card h1{
+            background-color: grey;
+            text-align: center;
+            padding: 20px;
+            margin: 20px auto;
+            width: auto;
+            border: 2px solid rgb(255, 255, 255);
+            border-radius: 10px;
+            
+        }
+        .para {
+            display: block;
+            background-color: grey;
+            font-size: 18px;
+            padding: 20px;
+            margin: 20px auto;
+            width: auto;
+            border: 2px solid rgb(255, 255, 255);
+            border-radius: 10px;
+        
+        }
+        h2{
+            display: block;
+            background-color: grey;
+            text-align: center;
+            padding: 20px;
+            margin: 20px auto;
+            margin-top: 70px;
+            width: auto;
+            border: 2px solid rgb(255, 255, 255);
+            border-radius: 10px;
+        }
+        .skill{
+            display: flex;
+            gap: 30px;
+            justify-content:center;
+            margin-top: 20px auto;
+        } 
+        .skill p {
+            display:flex;
+            justify-content:center;
+            background-color: grey;
+            align-items: center;
+            aspect-ratio:1/1;
+            width: 200px;
+            min-width: 120px;
+            border: 2px solid rgb(255, 255, 255);
+            border-radius: 10px;
+            font-size: 20px;
+            transition: 0.4s ease;
+            z-index: 1;
+        }
+        #scale:hover{
+            box-shadow: 0px 0px 15px rgba(255, 255, 255, 1);
+            background-color: rgb(122, 119, 119);
+            transform: scale(1.05);
+        }
+        #rotate:hover{
+            box-shadow: 0px 0px 15px rgba(255, 255, 255, 1);
+            background-color: rgb(122, 119, 119);
+            transform: rotate(10deg);
+        }
+        #translate:hover{
+            box-shadow: 0px 0px 15px rgba(255, 255, 255, 1);
+            background-color: rgb(122, 119, 119);
+            transform: translatey(10px) ;
+        }
+        .about{
+            display: block;
+            background-color: grey;
+            font-size: 18px;
+            padding:10px 30px;
+            margin: 20px auto;
+            width: auto;
+            border: 2px solid rgb(255, 255, 255);
+            border-radius: 10px;
+        }
+        
+        .footer {
+           
+        display: flex;
+        gap: 10;
+        justify-content: center;
+        margin-top: 30%;
+        }
+        .footer img{
+           
+            width: 18px;
+            height: 18px;
+            justify-content: flex-end;
+        }
+        .footer p{
+           font-family: Verdana, Geneva, Tahoma, sans-serif;
+            display: inline-flex;
+            text-align: center;
+        }
+        h6{
+            background-color:rgb(161, 156, 156);
+            text-align: center;
+            padding: 20px;
+            margin: 20px auto;
+            margin-top: 70px;
+            width: auto;
+            border: 2px solid rgb(255, 255, 255);
+            border-radius: 10px;
+            font-size: 20px;
+            color: whitesmoke;
+        }
+        a{
+            text-decoration: none;
+        }
+        #contact{
+            color: white;
+            margin-bottom: 20px;
+            position: relative;
+            bottom: 2px;
+        }
+    </style>
+</head>
+<body>
+            <h1>My Profile</h1>
+
+    <div class="card">
+          <img src="https://imgs.search.brave.com/t_GNUR0tApDeiFfc8Y0mLETT8GDDo7mmitEES1s6ptI/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly91eHdp/bmcuY29tL3dwLWNv/bnRlbnQvdGhlbWVz/L3V4d2luZy9kb3du/bG9hZC9wZW9wbGVz/LWF2YXRhcnMvbWFu/LXVzZXItY2lyY2xl/LWljb24ucG5n" 
+           alt="my image">
+           <div class="para">
+              <p><strong>Name:</strong> Susa </p>
+              <p><strong>Age:</strong> 20</p>
+              <p><strong>Role:</strong> Web Developer<p>
+              <p> <b>I am a beginner web developer learning HTML, CSS, and JavaScript step by step. Every day I practice small projects to improve my skills and build a strong foundation in web development.</b> </p>
+          </div>
+    </div>
+        <a href="#contact"><h6>Contact Me</h6> </a>
+        <h2>SKILLS ROW</h2>
+    <div class="skill">
+          <p id="scale">HTML</p>
+          <p id="rotate">CSS</p>
+          <p id="translate">Java Script</p>
+    </div>
+    <div class="about">
+        <h3>ABOUT ME</h3>
+          <ul>
+             <li>Watching Movies</li>
+             <li>Editing</li>
+             <li>Gaming</li>
+         </ul>
+         <ol>
+            <li>Wake up</li>
+            <li>Exercise</li>
+            <li>Sleep</li>
+         </ol>
+         <dl>
+            <dt>Name</dt>
+              <dd>Susa</dd>
+                 <dt>Goal</dt>
+                   <dd>Become a Web Developer</dd>
+         </dl>
+     </div>
+    <div class="footer">
+       <footer>
+           
+            <a href="https://github.com/susa1406" target="_blank"><p id="contact">GitHub</p>
+            <img src="https://imgs.search.brave.com/cv9MOw1ZUWuM5XkrwxWQGHA7yOOy8HRxgK8shPjqr8c/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuc2Vla2xvZ28u/Y29tL2xvZ28tcG5n/LzQ4LzIvZ2l0aHVi/LWxvZ28tcG5nX3Nl/ZWtsb2dvLTQ4MDQ1/MC5wbmc" 
+            alt="github image">
+        </a>
+      
+       </footer>
+    </div>
+   
+
+</body>
+</html>
